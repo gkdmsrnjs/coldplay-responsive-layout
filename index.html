@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>COLDPLAY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Marcellus&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo"><img src="assets/logo.png" alt="Coldplay" width="58" height="58" /></a>
+      <div class="header__menu" id="menu">
+        <nav class="gnb">
+          <a href="#">투어</a>
+          <a href="#">소식</a>
+          <a href="#music">음악</a>
+          <a href="#store">스토어</a>
+        </nav>
+        <div class="header__right">
+        <button class="lang" type="button"><img src="assets/icon-globe.svg" alt="" width="21" height="21" />KR</button>
+        <a href="#">고객지원</a>
+        <a href="#">로그인</a>
+          <a href="#" class="btn-join">가입하기</a>
+        </div>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 타이틀 -->
+    <section class="intro">
+      <span class="intro__rainbow crop" aria-hidden="true"><img src="assets/rainbow-left.png" alt="" /></span>
+      <img class="intro__title" src="assets/coldplay-title.png" alt="COLDPLAY" width="494" height="208" />
+      <img class="intro__hand" src="assets/handwriting.png" alt="" width="392" height="198" />
+    </section>
+
+    <!-- 대표 이미지 -->
+    <section class="hero">
+      <img src="assets/hero.jpg" alt="콜드플레이 멤버 사진" />
+    </section>
+
+    <!-- 음악 -->
+    <section class="music" id="music">
+      <div class="section-head">
+        <div class="music__title">
+          <h2 class="heading">음악</h2>
+          <div class="filters" role="radiogroup" aria-label="음악 종류">
+            <label class="filter"><input type="radio" name="type" value="album" checked /><span class="filter__box"></span>앨범</label>
+            <label class="filter"><input type="radio" name="type" value="single" /><span class="filter__box"></span>싱글</label>
+          </div>
+        </div>
+        <a href="#" class="more" aria-label="음악 더보기"><span class="crop crop--arrow"><img src="assets/arrow.png" alt="" /></span></a>
+      </div>
+
+      <ul class="albums">
+        <li class="album"><img src="assets/album-moon-music.png" alt="" /><p class="album__date">Released: 4 October, 2024</p><p class="album__name">MOON MUSiC</p></li>
+        <li class="album"><img src="assets/album-spheres.png" alt="" /><p class="album__date">Released: 15 October, 2021</p><p class="album__name">MUSIC OF THE SPHERES</p></li>
+        <li class="album"><img src="assets/album-everyday-life.png" alt="" /><p class="album__date">Released: 22 November, 2019</p><p class="album__name">EVERYDAY LIFE</p></li>
+        <li class="album"><img class="no-radius" src="assets/album-buenos-aires.png" alt="" /><p class="album__date">Released: 7 December, 2018</p><p class="album__name">LIVE IN BUENOS AIRES</p></li>
+        <li class="album"><img src="assets/album-kaleidoscope.png" alt="" /><p class="album__date">Released: 14 July 2017</p><p class="album__name">KALEIDOSCOPE EP</p></li>
+        <li class="album"><img src="assets/album-ahfod.png" alt="" /><p class="album__date">Released: 4 December, 2015</p><p class="album__name">A HEAD FULL OF DREAMS</p></li>
+        <li class="album"><img src="assets/album-gs-live.png" alt="" /><p class="album__date">Released: 24 November, 2014</p><p class="album__name">GHOST STORIES LIVE 2014</p></li>
+        <li class="album"><img src="assets/album-ghost-stories.png" alt="" /><p class="album__date">Released: 19 May, 2014</p><p class="album__name">GHOST STORIES</p></li>
+      </ul>
+    </section>
+
+    <!-- 스토어 -->
+    <section class="store" id="store">
+      <div class="section-head">
+        <div class="store__title">
+          <h2 class="heading">스토어</h2>
+          <p class="subheading">MUSIC OF THE SPHERES 월드투어</p>
+        </div>
+        <a href="#" class="more" aria-label="스토어 더보기"><span class="crop crop--arrow"><img src="assets/arrow.png" alt="" /></span></a>
+      </div>
+      <div class="products">
+        <article class="product">
+          <img src="assets/store-hoodie-1.png" alt="Music Of The Spheres 후디" width="150" height="193" />
+          <div class="product__info">
+            <div>
+              <h3 class="heading">Music Of The Spheres - Hoodie</h3>
+              <p class="product__price">€90,00 EUR</p>
+            </div>
+            <a href="#" class="btn">주문하기</a>
+          </div>
+        </article>
+        <article class="product">
+          <img src="assets/store-hoodie-2.png" alt="2025 월드투어 하트 후디" width="150" height="193" />
+          <div class="product__info">
+            <div>
+              <h3 class="heading">2025 MUSIC OF THE SPHERES WORLD TOUR HEART HOODIE</h3>
+              <p class="product__price">€95,00 EUR</p>
+            </div>
+            <a href="#" class="btn">주문하기</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 심볼 -->
+    <div class="symbols"><span class="crop crop--symbols"><img src="assets/symbols.png" alt="" /></span></div>
+
+    <!-- 앱 배너 -->
+    <section class="app-banner">
+      <div class="app-banner__text">
+        <h2 class="heading">콜드플레이 월드 투어 앱</h2>
+        <p>공연을 더욱 즐기기 위한 필수 앱, 지금 무료로 만나보세요</p>
+        <a href="#" class="btn btn--glass">지금 다운로드</a>
+      </div>
+      <img class="app-banner__badges" src="assets/app-badges.png" alt="App Store, Google Play" width="236" height="63" />
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__main">
+        <ul class="sns">
+          <li><a href="#" aria-label="Instagram"><img src="assets/sns-instagram.png" alt="" style="width:30px;height:30px" /></a></li>
+          <li><a href="#" aria-label="Facebook"><img src="assets/sns-facebook.png" alt="" style="width:27px;height:27px" /></a></li>
+          <li><a href="#" aria-label="X"><img src="assets/sns-x.png" alt="" style="width:23px;height:23px" /></a></li>
+          <li><a href="#" aria-label="Spotify"><img src="assets/sns-spotify.png" alt="" style="width:21px;height:21px" /></a></li>
+          <li><a href="#" aria-label="Apple Music"><img src="assets/sns-apple.png" alt="" style="width:22px;height:22px" /></a></li>
+          <li><a href="#" aria-label="Tidal"><img src="assets/sns-tidal.png" alt="" style="width:28px;height:28px" /></a></li>
+          <li><a href="#" aria-label="YouTube"><span class="crop crop--yt"><img src="assets/sns-youtube.png" alt="" /></span></a></li>
+          <li><a href="#" aria-label="TikTok"><span class="crop crop--tt"><img src="assets/sns-tiktok.png" alt="" /></span></a></li>
+        </ul>
+        <div class="footer__bottom">
+          <div class="partners">
+            <img src="assets/partner-1.png" alt="" width="38" height="42" />
+            <img class="plus-lighter" src="assets/partner-2.png" alt="Global Citizen" width="67" height="26" />
+            <img src="assets/partner-3.png" alt="ClientEarth" width="100" height="17" />
+          </div>
+          <span class="divider divider--long" aria-hidden="true"></span>
+          <div class="legal">
+            <ul class="legal__links">
+              <li><a href="#">개인정보 처리방침</a></li>
+              <li><a href="#">이용약관</a></li>
+              <li><a href="#">쿠키 정책</a></li>
+              <li><a href="#">쿠키 설정</a></li>
+            </ul>
+            <p>© COLDPLAY. SITE BY KWONHAEUN</p>
+          </div>
+        </div>
+      </div>
+      <img class="footer__heart" src="assets/heart.png" alt="" width="148" height="148" />
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    toggle.addEventListener('click', () => {
+      const open = document.querySelector('.header').classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
